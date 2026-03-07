@@ -8,7 +8,7 @@ public class PosSystemApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(PosSystemApplication.class, args);
-		System.out.println("Welcome to KPOS system");
+		System.out.println("Welcome to KPOS_1 system");
 	}
 
 }
